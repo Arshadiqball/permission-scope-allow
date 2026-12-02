@@ -1,0 +1,11 @@
+{
+  "schema": [
+    "invoices.read",
+    "invoices.write",
+    "logs.read"
+  ],
+  "used": [
+    "invoices.read",
+    "logs.read"
+  ]
+}
